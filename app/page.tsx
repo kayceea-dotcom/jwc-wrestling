@@ -28,10 +28,10 @@ export default function HomePage() {
 
       <section className="bg-gold py-10">
         <div className="max-w-6xl mx-auto px-4 text-center">
-          <span className="font-display text-xs font-semibold tracking-[0.3em] uppercase text-black/60 block mb-2">JWC Girls Club</span>
+          <span className="font-display text-xs font-semibold tracking-[0.3em] uppercase text-black/60 block mb-2">Juab Girls Wrestling</span>
           <h2 className="font-display text-3xl md:text-5xl font-bold uppercase text-black mb-2">Practices Are Happening Now</h2>
           <p className="text-black/70 font-medium mb-6">Join us today</p>
-          <div className="grid md:grid-cols-2 gap-4 max-w-3xl mx-auto text-left">
+          <div className="grid md:grid-cols-3 gap-4 max-w-5xl mx-auto text-left">
             <div className="bg-black p-5">
               <div className="font-display text-xs tracking-widest uppercase text-gold mb-1">PreK – 3rd Grade</div>
               <div className="text-white text-lg font-semibold">Mondays &amp; Wednesdays</div>
@@ -43,6 +43,12 @@ export default function HomePage() {
               <div className="text-white text-lg font-semibold">Mondays, Tuesdays &amp; Wednesdays</div>
               <div className="text-white/70">4:00 – 6:00 PM</div>
               <div className="text-white/50 text-sm">Nebo View Elementary</div>
+            </div>
+            <div className="bg-black p-5">
+              <div className="font-display text-xs tracking-widest uppercase text-gold mb-1">High School · Open Mats</div>
+              <div className="text-white text-lg font-semibold">Mondays &amp; Thursdays</div>
+              <div className="text-white/70">5:00 – 6:30 PM</div>
+              <div className="text-white/50 text-sm">Juab Jr. High School</div>
             </div>
           </div>
           <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
@@ -61,8 +67,8 @@ export default function HomePage() {
           <div className="bg-black hive-pattern border-l-4 border-gold p-6 md:p-8 flex flex-col md:flex-row md:items-center justify-between gap-6">
             <div className="max-w-xl">
               <span className="font-display text-xs font-semibold tracking-[0.3em] uppercase text-gold block mb-2">Limited Time</span>
-              <h2 className="font-display text-3xl md:text-4xl font-bold uppercase text-white mb-2">Club Team Gear Store Is Open</h2>
-              <p className="text-white/70 leading-relaxed mb-5">Warm-ups, singlets, and backpacks. Order by <span className="text-white font-semibold">Oct 26 at 11:59 PM</span>.</p>
+              <h2 className="font-display text-3xl md:text-4xl font-bold uppercase text-white mb-2">Club Team Gear Store Reopens Nov 4</h2>
+              <p className="text-white/70 leading-relaxed mb-5">Warm-ups, singlets, and backpacks. The store closes <span className="text-white font-semibold">Nov 11</span>.</p>
               <Link href="/shop" className="inline-block font-display font-bold tracking-widest uppercase text-sm bg-gold text-black px-8 py-3 hover:bg-yellow-400 transition-colors">
                 Shop All Gear
               </Link>

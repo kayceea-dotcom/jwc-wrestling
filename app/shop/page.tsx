@@ -17,7 +17,7 @@ export default function ShopPage() {
         <h1 className="font-display text-6xl font-bold uppercase text-black mb-12">Shop</h1>
 
         <h2 className="font-display text-3xl font-bold uppercase text-black mb-2">Club Team Gear</h2>
-        <p className="text-steel text-lg max-w-2xl mb-8">Official JWC Girls Club gear for our athletes. The store closes Oct 26 at 11:59 PM.</p>
+        <p className="text-steel text-lg max-w-2xl mb-8">Official JWC Girls Club gear for our athletes. The club store reopens Nov 4 and closes Nov 11.</p>
 
         <div className="grid md:grid-cols-3 gap-6 mb-8">
           {teamGear.map((item) => (
