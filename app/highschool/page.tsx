@@ -13,6 +13,14 @@ export default function HighSchoolPage() {
         </div>
       </section>
 
+      <section className="bg-gold py-8">
+        <div className="max-w-6xl mx-auto px-4 text-center">
+          <span className="font-display text-xs font-semibold tracking-[0.3em] uppercase text-black/60 block mb-2">Open Mats · High School Only</span>
+          <h2 className="font-display text-3xl md:text-4xl font-bold uppercase text-black mb-1"><span className="block md:inline">Mondays &amp; Thursdays</span><span className="hidden md:inline"> · </span><span className="block md:inline">5:00 – 6:30 PM</span></h2>
+          <p className="text-black/70 font-medium">Juab Jr. High School</p>
+        </div>
+      </section>
+
       <section className="bg-offwhite py-20">
         <div className="max-w-6xl mx-auto px-4">
           <p className="text-steel text-lg leading-relaxed max-w-2xl mb-8">
@@ -40,13 +48,7 @@ export default function HighSchoolPage() {
           <h2 className="font-display text-4xl font-bold uppercase text-black mb-4">Contact the Program</h2>
           <p className="text-steel mb-2">Billy Cox</p>
           <p className="text-steel mb-2"><a href="tel:8017837978" className="hover:text-gold transition-colors">801-783-7978</a></p>
-          <p className="text-steel mb-8"><a href="mailto:12billycox@gmail.com" className="hover:text-gold transition-colors">12billycox@gmail.com</a></p>
-          <div className="inline-block bg-black hive-pattern border-l-4 border-gold px-10 py-6 text-center">
-            <div className="font-display text-xs tracking-[0.3em] uppercase text-gold mb-2">Open Mats · High School Only</div>
-            <div className="text-white text-xl font-semibold mb-1">Mondays &amp; Thursdays</div>
-            <div className="text-white/70">5:00 – 6:30 PM</div>
-            <div className="text-white/50 text-sm mt-1">Juab Jr. High School</div>
-          </div>
+          <p className="text-steel"><a href="mailto:12billycox@gmail.com" className="hover:text-gold transition-colors">12billycox@gmail.com</a></p>
         </div>
       </section>
     </>
