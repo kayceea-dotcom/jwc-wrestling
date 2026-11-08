@@ -15,9 +15,10 @@ export default function HighSchoolPage() {
 
       <section className="bg-gold py-8">
         <div className="max-w-6xl mx-auto px-4 text-center">
-          <span className="font-display text-xs font-semibold tracking-[0.3em] uppercase text-black/60 block mb-2">Open Mats · High School Only</span>
-          <h2 className="font-display text-3xl md:text-4xl font-bold uppercase text-black mb-1"><span className="block md:inline">Mondays &amp; Thursdays</span><span className="hidden md:inline"> · </span><span className="block md:inline">5:00 – 6:30 PM</span></h2>
-          <p className="text-black/70 font-medium">Juab Jr. High School</p>
+          <span className="font-display text-xs font-semibold tracking-[0.3em] uppercase text-black/60 block mb-2">High School Season Practice</span>
+          <h2 className="font-display text-3xl md:text-4xl font-bold uppercase text-black mb-1"><span className="block md:inline">Monday – Friday</span><span className="hidden md:inline"> · </span><span className="block md:inline">4:00 – 6:00 PM</span></h2>
+          <p className="text-black/80 font-medium">Saturdays 10:00 AM – 12:00 PM</p>
+          <p className="text-black/70 text-sm mt-1">Unless there&apos;s a competition</p>
         </div>
       </section>
 

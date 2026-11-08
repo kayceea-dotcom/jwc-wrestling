@@ -45,10 +45,11 @@ export default function HomePage() {
               <div className="text-white/50 text-sm">Nebo View Elementary</div>
             </div>
             <div className="bg-black p-5">
-              <div className="font-display text-xs tracking-widest uppercase text-gold mb-1">High School · Open Mats</div>
-              <div className="text-white text-lg font-semibold">Mondays &amp; Thursdays</div>
-              <div className="text-white/70">5:00 – 6:30 PM</div>
-              <div className="text-white/50 text-sm">Juab Jr. High School</div>
+              <div className="font-display text-xs tracking-widest uppercase text-gold mb-1">High School · Season Practice</div>
+              <div className="text-white text-lg font-semibold">Monday – Friday</div>
+              <div className="text-white/70">4:00 – 6:00 PM</div>
+              <div className="text-white/70">Saturdays 10:00 AM – 12:00 PM</div>
+              <div className="text-white/50 text-sm">Unless there&apos;s a competition</div>
             </div>
           </div>
           <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
@@ -106,21 +107,6 @@ export default function HomePage() {
               <Link href="/club" className="inline-block font-display text-xs font-bold tracking-widest uppercase bg-crimson text-white px-5 py-2 hover:bg-red-800 transition-colors">Learn More</Link>
             </div>
           </div>
-        </div>
-      </section>
-
-      <section className="bg-black py-16 hive-pattern border-y-4 border-gold">
-        <div className="max-w-6xl mx-auto px-4">
-          <span className="font-display text-xs font-semibold tracking-[0.3em] uppercase text-gold block mb-4 text-center">Open Mats</span>
-          <h2 className="font-display text-4xl md:text-5xl font-bold uppercase text-white text-center mb-10">Come Wrestle With Us</h2>
-          <div className="max-w-sm mx-auto">
-            <div className="bg-white/5 border border-gold/30 p-6 text-center">
-              <div className="font-display text-xs tracking-widest uppercase text-gold mb-2">High School Only</div>
-              <div className="text-white text-xl font-semibold mb-1">Mondays & Thursdays</div>
-              <div className="text-white/70">5:00 – 6:30 PM</div>
-            </div>
-          </div>
-          <p className="text-white/60 text-center mt-4">Held at Juab Jr. High School</p>
         </div>
       </section>
 
