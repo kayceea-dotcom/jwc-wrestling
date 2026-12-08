@@ -29,7 +29,7 @@ export default function Footer() {
             <Link href="/contact" className="text-sm hover:text-gold transition-colors">Contact Us</Link>
             <a href="/register" className="text-sm hover:text-gold transition-colors">Register on ShortStoppr</a>
             <a href="https://stores.inksoft.com/jwc_girls/shop/home" target="_blank" rel="noopener noreferrer" className="text-sm hover:text-gold transition-colors">Club Team Gear Store</a>
-            <a href="https://tellitwithatee.com/juab_wrestling/shop/home" target="_blank" rel="noopener noreferrer" className="text-sm hover:text-gold transition-colors">Fan Gear Store</a>
+            <a href="https://www.amazon.com/s?rh=n%3A7141123011%2Cp_4%3AJWC%2BGIrls&ref=bl_sl_s_ap_web_7141123011" target="_blank" rel="noopener noreferrer" className="text-sm hover:text-gold transition-colors">Fan Gear Store</a>
             <a href="mailto:kayceea@gmail.com" className="text-sm hover:text-gold transition-colors">kayceea@gmail.com</a>
           </div>
         </div>

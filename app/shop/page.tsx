@@ -1,7 +1,7 @@
 import Image from "next/image";
 
 const TEAM_GEAR_URL = "https://stores.inksoft.com/jwc_girls/shop/home";
-const FAN_GEAR_URL = "https://tellitwithatee.com/juab_wrestling/shop/home";
+const FAN_GEAR_URL = "https://www.amazon.com/s?rh=n%3A7141123011%2Cp_4%3AJWC%2BGIrls&ref=bl_sl_s_ap_web_7141123011";
 
 const teamGear = [
   { name: "Warm-Up Set", photo: "/shop-warmup-set.webp" },

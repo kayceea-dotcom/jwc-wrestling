@@ -3,7 +3,7 @@ import { useState } from "react";
 import Link from "next/link";
 
 const CLUB_GEAR_URL = "https://stores.inksoft.com/jwc_girls/shop/home";
-const FAN_GEAR_URL = "https://tellitwithatee.com/juab_wrestling/shop/home";
+const FAN_GEAR_URL = "https://www.amazon.com/s?rh=n%3A7141123011%2Cp_4%3AJWC%2BGIrls&ref=bl_sl_s_ap_web_7141123011";
 
 type NavChild = { href: string; label: string; external?: boolean };
 type NavLink = { href?: string; label: string; children?: NavChild[] };
