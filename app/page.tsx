@@ -1,5 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
+import NextUp from "@/components/NextUp";
+import { wrestlerOfTheWeek as wotw } from "@/lib/wrestlerOfTheWeek";
 
 export default function HomePage() {
   return (
@@ -23,6 +25,7 @@ export default function HomePage() {
             <Link href="/highschool" className="font-display font-bold tracking-widest uppercase text-sm bg-gold text-black px-8 py-4 hover:bg-yellow-400 transition-colors">High School Program</Link>
             <Link href="/club" className="font-display font-bold tracking-widest uppercase text-sm border border-gold/50 text-gold px-8 py-4 hover:border-gold hover:bg-gold/10 transition-colors">JWC Girls Club</Link>
           </div>
+          <NextUp />
         </div>
       </section>
 
@@ -132,6 +135,30 @@ export default function HomePage() {
               <Image src="/hs-action-2.jpg" alt="Juab Girls Wrestling action" fill className="object-cover" />
               <div className="absolute -bottom-4 -left-4 w-24 h-24 bg-gold" />
               <div className="absolute -top-4 -right-4 w-16 h-16 bg-crimson" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-black hive-pattern border-y-4 border-gold py-16">
+        <div className="max-w-6xl mx-auto px-4">
+          <div className="grid md:grid-cols-[minmax(0,380px)_1fr] gap-10 md:gap-14 items-center">
+            <div className="grid grid-cols-2 gap-3 items-start">
+              {wotw.photos.map((p, i) => (
+                <div key={p.src} className={`relative aspect-[3/4] overflow-hidden border border-gold/30 ${i === 1 ? "mt-8" : ""}`}>
+                  <Image src={p.src} alt={p.alt} fill sizes="(min-width: 768px) 190px, 45vw" className="object-cover" />
+                </div>
+              ))}
+            </div>
+            <div>
+              <span className="font-display text-xs font-semibold tracking-[0.3em] uppercase text-gold block mb-3">Wrestler of the Week · {wotw.week}</span>
+              <h2 className="font-display text-4xl md:text-6xl font-bold uppercase text-white leading-none mb-2">{wotw.name}</h2>
+              <p className="font-display text-sm tracking-widest uppercase text-gold/80 mb-6">{wotw.tagline}</p>
+              <div className="space-y-4 max-w-2xl">
+                {wotw.paragraphs.map((text, i) => (
+                  <p key={i} className={i === 0 ? "text-white text-lg leading-relaxed" : "text-white/75 leading-relaxed"}>{text}</p>
+                ))}
+              </div>
             </div>
           </div>
         </div>
